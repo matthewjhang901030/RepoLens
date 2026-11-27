@@ -1,4 +1,5 @@
 # RepoLens
+<img width="2325" height="1262" alt="image" src="https://github.com/user-attachments/assets/58937943-9277-42d3-8b07-b11d5756f6a7" />
 
 **100% browser-native, local-first AI codebase explorer with client-side semantic vector search, line-level citation jumping, and auto-generated architecture maps.**
 
