@@ -1,0 +1,6 @@
+{
+  "name": "RepoLens",
+  "description": "100% browser-native, local-first AI codebase explorer with client-side semantic vector search, tiered local LLM chat, and auto-generated Mermaid architecture maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
